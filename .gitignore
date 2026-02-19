@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv
+venv/
+ENV/
+env/
+
+# IDE
+.vscode
+.idea
+
+# ──────────────────────────────────────────
+# Database (앱 실행 시 자동 생성)
+# ──────────────────────────────────────────
+*.db
+*.sqlite3
+
+# ──────────────────────────────────────────
+# 환경 변수 / 시크릿 (API 키 보호)
+# ──────────────────────────────────────────
+.env
+.env.local
+
+# ──────────────────────────────────────────
+# 대용량 데이터 파일 (GitHub 100MB 제한)
+# ──────────────────────────────────────────
+# DrugBank 원본 XML (1.8GB)
+data/full database.xml
+
+# PharmVar CYP2D6 HTML 원본 파일 (110MB)
+data/raw/genes/
+
+# 전처리 캐시 (재생성 가능)
+validation/cache/
+
+# mPBPK 중복 학습 결과 (최신 2개)
+data/processed/mpbpk_training_data_pyxidis.csv
+models/mpbpk/mpbpk_classifier_20260219_140105.pkl
+models/mpbpk/mpbpk_classifier_20260219_140449.pkl
+
+# LD50 원본 탭 파일 (ld50.csv 있음)
+data/ld50_zhu.tab
+
+# ──────────────────────────────────────────
+# 디버그 / 테스트 잔재 (소량이지만 제외)
+# ──────────────────────────────────────────
+inspect_db_output.txt
+server_debug.log
+single_prediction_output.csv
+
+# ──────────────────────────────────────────
+# 기타 불필요 파일
+# ──────────────────────────────────────────
+uv.lock
+*.bak
+PKSmart_Phase1_Backup/
+bak/
+
+# uv.lock (requirements.txt가 있으면 불필요)
+uv.lock
